@@ -2,7 +2,7 @@
 
 One line, under fifteen words, in the fridge's own voice, written by `main.py` (Python standard library only) to `/output/entry.txt`.
 
-Competition: https://make.fun/c/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69
+Competition: https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69
 
 ![make.fun competition](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69.svg)
 ![rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/Siriusbounty/fridge-sirius-20261226/rank.svg)
